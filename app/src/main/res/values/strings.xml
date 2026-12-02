@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">LumenCut</string>
+    <string name="studio_tagline">Open-Source · 100% Offline · Local AI HD</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_upscaler">AI Upscaler</string>
+    <string name="nav_exports">Exports</string>
+    <string name="nav_engine">Open Engine</string>
+    <string name="action_new_project">New Video Edit</string>
+    <string name="action_import_video">Import Video</string>
+    <string name="action_demo_clip">Try 480p Demo Clip</string>
+    <string name="action_export_hd">Export HD Video</string>
+    <string name="action_ai_upscale">AI HD Upscale</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_split_clip">Split clip at playhead</string>
+    <string name="cd_delete_clip">Delete selected clip</string>
+    <string name="cd_compare_slider">Drag to compare original vs AI upscaled frame</string>
+</resources>

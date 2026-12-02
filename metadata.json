@@ -1,0 +1,6 @@
+{
+  "name": "LumenCut",
+  "description": "Offline open-source video editor and local AI HD upscaler with multi-resolution export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
